@@ -1,0 +1,58 @@
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color:saddlebrown;
+  background-image: url("images/babypink.jpg.png");
+  background-size: cover;
+  background-attachment: fixed;
+  color:black;
+}
+
+nav {
+  background-color: wheat;
+  border: 2px solid goldenrod;
+  width: 550px;
+  padding: 15px;
+  margin: 20px 20px 0 auto;
+  text-align: center;
+  color:black;
+}
+nav a {
+  margin: 0 20px;
+  color:black;
+}
+
+h1 {
+  font-size: 33px;
+  color: black;
+  margin: 20px;
+}
+p{
+  font-size:24px;
+}
+.cards {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+}
+.card {
+  background-color:cornsilk;
+  color: black;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  flex: 1;
+}
+.card img {
+  width: 50px;
+  height: auto;
+  object-fit: cover;
+  width:50%;
+}
+
+footer {
+  background-color:red;
+  text-align: center;
+  padding: 5px;
+  color: black;
+}

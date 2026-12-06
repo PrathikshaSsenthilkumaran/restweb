@@ -38,7 +38,7 @@ home.html
 
 <body>
 
-    <!-- Navigation Bar -->
+    
     <header>
     <nav>
         <a href="Home.html">HOME</a>
@@ -48,7 +48,7 @@ home.html
     </nav>
 </header>
 
-    <!-- Home Banner -->
+    
     <section class="banner">
         <div class="banner-content">
             <h1>Welcome to Namba Restaurant</h1>
@@ -57,10 +57,10 @@ home.html
             
         </div>
     </section>
-    <!-- Opening Hours -->
+    
 
 
-    <!-- About Section -->
+    
     <section class="about">
         <h1>EXPLORE OUR  RESTAURANT</h1>
 
@@ -79,7 +79,7 @@ home.html
         </p>
     </section>
 
-    <!-- Special Section -->
+    
     <section class="special">
         <div class="special-image">
             <img src="https://basepic.com/Mt6URxgE.png" width="700>"
@@ -96,7 +96,7 @@ home.html
             
         </div>
     </section>
-    <!-- Opening Hours -->
+    
 <div class="timings">
     <h1>OUR OPENING HOURS</h1>
     
@@ -105,7 +105,7 @@ home.html
     </p>
 </section>
 
-    <!-- Footer -->
+  
     <footer class="my-footer">
         &copy;Prathiksha S - (26002593)
     </footer>

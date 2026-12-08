@@ -112,9 +112,9 @@ home.html
 
 </body>
 </html>
-```
+
 menu.html
-```
+
 <html>
 <head>
   <title>Menu</title>
@@ -149,9 +149,9 @@ menu.html
   <footer>prathiksha.s (26002593)</footer>
 </body>
 </html>
-```
+
 admin.html
-```
+
 <html>
 <head>
   <title>founder</title>
@@ -179,9 +179,9 @@ admin.html
   <footer> prathiksha s- (26002593)</footer>
 </body>
 </html>
-```
+
 contact.html
-```
+
 <html>
 <head>
   <title>Contacts</title>
@@ -215,7 +215,7 @@ contact.html
   <footer>prathiksha s- (26002593)</footer>
 </body>
 </html>
-```
+
 home.css
 body {
   margin: 0;
@@ -333,7 +333,7 @@ footer {
   font-size:200px
   color: black;
 }
-```
+
 admin.css
 body {
   margin: 0;

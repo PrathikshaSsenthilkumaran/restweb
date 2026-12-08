@@ -437,20 +437,21 @@ footer {
 ![alt text](<Screenshot (65).png>)
 ![alt text](<Screenshot (66).png>)
 ![alt text](<Screenshot (67).png>)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 ## RESULT:
 The program for designing software company website using HTML and CSS is completed successfully.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

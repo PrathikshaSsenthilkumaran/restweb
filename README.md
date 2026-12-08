@@ -216,6 +216,221 @@ contact.html
 </body>
 </html>
 ```
+home.css
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color:saddlebrown;
+  background-image: url("images/babypink.jpg.png");
+  background-size: cover;
+  background-attachment: fixed;
+  color:black;
+}
+
+nav {
+  background-color: wheat;
+  border: 2px solid goldenrod;
+  width: 550px;
+  padding: 15px;
+  margin: 20px 20px 0 auto;
+  text-align: center;
+  color:black;
+}
+nav a {
+  margin: 0 20px;
+  color:black;
+}
+
+h1 {
+  font-size: 33px;
+  color: black;
+  margin: 20px;
+}
+p{
+  font-size:24px;
+}
+.cards {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+}
+.card {
+  background-color:cornsilk;
+  color: black;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  flex: 1;
+}
+.card img {
+  width: 50px;
+  height: auto;
+  object-fit: cover;
+  width:50%;
+}
+
+footer {
+  background-color:red;
+  text-align: center;
+  padding: 5px;
+  color: black;
+}
+```
+menu.css
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: saddlebrown;
+  background-image: url("images/menu.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+}
+
+nav {
+  background-color: wheat;
+  border: 2px solidgoldenrod;
+  width: 550px;
+  padding: 15px;
+  margin: 20px 20px 0 auto;
+  text-align: center;
+}
+nav a {
+  margin: 0 20px;
+  color: maroon;
+}
+
+h1 {
+  font-size: 80px;
+  color: mediumvioletred;
+  margin: 20px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns:repeat(4,1fr);
+  gap: 20px;
+  padding: 20px;
+}
+.card {
+  background-color: cornsilk;
+  color: black;
+  text-align: center;
+  padding: 20px;
+  border-radius: 10px;
+  flex: 1;
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+footer {
+  background-color:sienna;
+  text-align: center;
+  padding: 5px;
+  font-size:200px
+  color: black;
+}
+```
+admin.css
+body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color: saddlebrown;
+  background-image: url("images/admin.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  color: white;
+}
+
+nav {
+  background-color: wheat;
+  border: 2px solidgoldenrod;
+  width: 550px;
+  padding: 15px;
+  margin: 20px 20px 0 auto;
+  text-align: center;
+}
+nav a {
+  margin: 0 20px;
+  color: maroon;
+}
+
+h1 {
+  font-size: 80px;
+  color: maroon;
+  margin: 20px;
+}
+
+.cards {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+}
+.card {
+  background-color: cornsilk;
+  color: black;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  flex: 1;
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  margin:0 auto;
+}
+
+footer {
+  background-color: sienna;
+  text-align: center;
+  padding: 5px;
+  color: white;
+  ```
+  contact.css
+  body {
+  margin: 0;
+  font-family: Georgia, serif;
+  background-color:saddlebrown;
+  background-image: url("images/images.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+  color: babypink;
+}
+
+nav {
+  background-color: wheat;
+  border: 2px solid goldenrod;
+  width: 550px;
+  padding: 15px;
+  margin: 20px 20px 0 auto;
+  text-align: center;
+}
+nav a {
+  margin: 0 20px;
+  color: maroon;
+}
+
+h1 {
+  font-size: 80px;
+  colorgold;
+  margin: 20px;
+}
+
+.content {
+  padding: 20px;
+}
+
+footer {
+  background-color:sienna;
+  text-align: center;
+  padding: 5px;
+  color: white;
+}
+```
 ## OUTPUT:
 ![alt text](<Screenshot (63).png>)
 ![alt text](<Screenshot (64).png>)
